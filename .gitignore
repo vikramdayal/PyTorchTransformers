@@ -1,10 +1,12 @@
+tab-transformers/.DS_Store
+tab-transformers/tabtx_out/*
+*.csv
+tab-transformers/emb_xgb_out/*
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
 *$py.class
-tab-transformers/.DS_Store
-tab-transformers/tabtx_out/*
-*.csv
 
 # C extensions
 *.so

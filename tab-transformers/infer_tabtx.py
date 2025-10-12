@@ -155,6 +155,7 @@ class TabTxPredictor:
         # rolling params from training
         window = self.cfg["rolling_window"]
         shift_one = self.cfg["shift_current_row"]
+        ''' -- remove
         include_cat_rolling = self.cfg["include_cat_rolling"]
         cat_cols_for_rolling = [c for c in self.cat_cols if c != "source"] if include_cat_rolling else []
 
@@ -164,6 +165,7 @@ class TabTxPredictor:
             cat_cols_for_rolling=cat_cols_for_rolling,
             window=window, shift_one=shift_one
         )
+        '''
 
         # ensure numeric columns exist (if missing due to empty window early on)
         num_base = list(self.cfg["num_cols"]) + ["_hour_sin","_hour_cos","_dow_sin","_dow_cos"]
